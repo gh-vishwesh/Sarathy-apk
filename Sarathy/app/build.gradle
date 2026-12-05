@@ -1,0 +1,44 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.sarathy.app"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.sarathy.app"
+        minSdk 21          // Android 5.0 and newer: practically every Android phone in use
+        targetSdk 34
+        versionCode 16
+        versionName "16.0"
+    }
+
+    signingConfigs {
+        release {
+            // Keystore made for SARATHY. Keep this file (and this repo) private:
+            // anyone with it can publish updates that phones accept as SARATHY.
+            storeFile file("sarathy-release.jks")
+            storePassword System.getenv("SARATHY_STORE_PASSWORD") ?: "sarathy-change-me"
+            keyAlias "sarathy"
+            keyPassword System.getenv("SARATHY_KEY_PASSWORD") ?: "sarathy-change-me"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // Keep JPEG photos as they are (already compressed).
+    androidResources {
+        noCompress += ["jpg"]
+    }
+}
