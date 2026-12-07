@@ -10,8 +10,8 @@ android {
         applicationId "com.sarathy.app"
         minSdk 21          // Android 5.0 and newer: practically every Android phone in use
         targetSdk 34
-        versionCode 16
-        versionName "16.0"
+        versionCode 17
+        versionName "17.0"
     }
 
     signingConfigs {

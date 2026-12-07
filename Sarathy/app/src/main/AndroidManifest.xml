@@ -3,6 +3,9 @@
 
     <!-- No internet permission is needed for the app itself: all content is bundled.
          Official websites open in the phone's own browser. -->
+    <!-- Microphone, for the in-app "Speak your problem" voice input (asked only when the mic is tapped). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
     <queries>
         <intent>
             <action android:name="android.speech.RecognitionService" />

@@ -3,35 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#063b78">
+<meta name="theme-color" content="#0a2e6e">
 <title>SARATHY | Justice &amp; Support</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <img class="banner" src="img/banner.jpg" alt="SARATHY - A Guide When You Need Direction">
-  <div class="langrow">
-    <label for="lang">மொழி / Language / भाषा</label>
-    <select id="lang">
-      <option value="Tamil">தமிழ்</option>
-      <option value="English">English</option>
-      <option value="Hindi">हिन्दी</option>
-    </select>
+<header class="appbar">
+  <div class="brand">
+    <img class="logo" src="img/logo.png" alt="">
+    <div class="brand-text">
+      <div class="brand-name">SARATHY <span class="brand-ta">சாரதி</span></div>
+      <div class="brand-tag" id="brandTag">A guide when you need direction</div>
+    </div>
+  </div>
+  <div class="langs" role="radiogroup" aria-label="மொழி / Language / भाषा">
+    <button class="lang" data-lang="Tamil" role="radio">தமிழ்</button>
+    <button class="lang" data-lang="English" role="radio">EN</button>
+    <button class="lang" data-lang="Hindi" role="radio">हिन्दी</button>
   </div>
 </header>
 
 <main id="view" tabindex="-1"></main>
 
 <footer class="helplines">
-  <div class="hl-title">IMPORTANT HELPLINES (INDIA)</div>
-  <div class="hl-row">
-    <button class="hl red" data-dial="112">112<span>Emergency</span></button>
-    <button class="hl" data-dial="181">181<span>Women</span></button>
-    <button class="hl" data-dial="1930">1930<span>Cyber fraud</span></button>
-    <button class="hl" data-dial="1098">1098<span>Child</span></button>
-    <button class="hl" data-dial="15100">15100<span>Legal aid</span></button>
-  </div>
-  <div class="hl-note">*Helpline availability may vary by State/service. In immediate danger, call 112 directly.</div>
+  <div class="hl-title" id="hlTitle">IMPORTANT HELPLINES (INDIA)</div>
+  <div class="hl-row" id="hlRow"></div>
 </footer>
 
 <div id="modal" class="modal" hidden>

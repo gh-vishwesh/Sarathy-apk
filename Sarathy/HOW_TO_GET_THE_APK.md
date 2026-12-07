@@ -33,7 +33,7 @@ allow "Install unknown apps" for the app you opened it from when Android asks.
 | Pictures, all guidance text, 3 languages, search | Yes, always |
 | Helpline call buttons | Yes (opens the dialler; the user presses call) |
 | **Listen to solution** (text-to-speech) | Yes, once the phone has the Tamil/Hindi voice. If missing, SARATHY opens the voice download screen: download once with internet |
-| **Speak** (voice input) | Yes, if the phone has the offline speech pack for that language (Settings > Google > Voice > Offline speech recognition). Otherwise it needs internet |
+| **Speak** (voice input) | Tamil, Hindi and English work with internet. Without internet it needs the offline speech pack for that language (Settings > Google > Voice > Offline speech recognition). The app asks for microphone permission the first time |
 | Official complaint websites | Need internet |
 
 ## Signing key: keep it safe
